@@ -7,16 +7,20 @@
 
 [Google's conventions](https://google.github.io/styleguide/javaguide.html) will be followed, more importantly the naming conventions in section 5 on that page.
 
-# 2. Trivia Sources (package bluepizza.voicetrivia.questions.sources)
+# 2. Top-Level Architecture
 
-## 2.1 Links to actual trivia sources
+![potato](http://i.imgur.com/DCkX3yj.png)
+
+# 3. Trivia Sources (package bluepizza.voicetrivia.questions.sources)
+
+## 3.1 Links to actual trivia sources
 
 * [OpenTDB](http://opentdb.com/api_config.php)
 * [This awesome guy's Excel files from Reddit](https://www.reddit.com/r/trivia/comments/3wzpvt/free_database_of_50000_trivia_questions/)
 * [Some old IRC wiki](https://web.archive.org/web/20150418134735/http://www.irc-wiki.org/Category:Trivia_questions#Where_can_I_get_these_funky_new_questions.3F)
 * [MoxQuizz](http://moxquizz.de/download.html)
 
-## 2.2 How it should work
+## 3.2 How it should work
 
 - The trivia sources package will be responsible for managing trivia sources: loading questions from sources, pre-loading questions and providing the means to interface with various types of sources.
 - A persistent file will contain the definition of all available sources (AKA the trivia sources file); this file will not contain actual questions, but the necessary information to use those sources to acquire questions. Ideally, this would be an XML file.
@@ -25,7 +29,7 @@
 - Using a TriviaSourceManager, users would be able to load into memory a number of trivia questions. TriviaSourceManager will also let users select which sources from which to take trivia.
 - Trivia sources will either be from a local file (CSV) or through internet. It shall be made possible to predownload trivia from internet sources in advance and convert them into a local trivia source.
 
-## 2.3 Implementation class diagram stub
+## 3.3 Implementation class diagram stub
 
 _(Keep in mind that this is not set in stone)_
 
@@ -51,7 +55,7 @@ These classes are part of bluepizza.voicetrivia.questions.sources:
 
 * **TriviaSourceManager**: Manages available trivia sources and lets the user generate a list of trivia questions based on the selected sources.
 
-## 2.4 Trivia Format
+## 3.4 Trivia Format
 
 Locally stored questions shall be stored in the following CSV format:
 
