@@ -7,3 +7,7 @@ There exist multiple sources of trivia; some come in the form of CSV, Excel, a w
 ### User Interface
 
 Naturally, this app will need a UI.
+
+### Trivia Engine
+
+There needs to be a class for shuffling, choosing and organising questions. Keeping score would also be needed. This would form the core of the application.
