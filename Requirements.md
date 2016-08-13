@@ -3,7 +3,11 @@
 
 [Android Studio](https://developer.android.com/studio/index.html) will be the IDE used, since it's available on my primary OS (Ubuntu) and the official IDE for Android development. If you can get the project to load on a different IDE without breaking anything, that's fine too.
 
-## Trivia Sources (package bluepizza.voicetrivia.questions.sources)
+## Coding Conventions
+
+[Google's conventions](https://google.github.io/styleguide/javaguide.html) will be followed, more importantly the naming conventions in section 5 on that page.
+
+# Trivia Sources (package bluepizza.voicetrivia.questions.sources)
 
 ### Links to actual trivia sources
 
@@ -23,6 +27,10 @@
 ### Implementation class diagram stub
 
 ![asdasd](http://i.imgur.com/JrO0N9K.png)
+
+TriviaQuestion: Contains the definition of a question, including the string of the question as well as its answers. It will provide methods to generate a shuffled list of answers.
+
+AnswerSet: A shuffled list of answers, returned by TriviaQuestion.generateAnswerSet()
 
 ### Trivia Format
 
