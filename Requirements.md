@@ -1,10 +1,10 @@
-### Trivia Sources
+# Trivia Sources
 
-# Implementation class diagram stub
+### Implementation class diagram stub
 
 ![asdasd](http://i.imgur.com/JrO0N9K.png)
 
-# Trivia Format
+### Trivia Format
 
 Trivia questions shall be stored in the following CSV format:
 
