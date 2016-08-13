@@ -11,16 +11,22 @@
 
 ![potato](http://i.imgur.com/DCkX3yj.png)
 
-# 3. Trivia Sources (package bluepizza.voicetrivia.questions.sources)
+# 3. Trivia Questions (package bluepizza.voicetrivia.questions)
 
-## 3.1 Links to actual trivia sources
+This is the core of the application; the classes of the objects that are created by the triviasources package and used by triviaengine package are in here: (there isn't much here, right now)
+
+![waffles](http://imgur.com/J5dmSHV.jpg)
+
+# 4. Trivia Sources (package bluepizza.voicetrivia.questions.sources)
+
+## 4.1 Links to actual trivia sources
 
 * [OpenTDB](http://opentdb.com/api_config.php)
 * [This awesome guy's Excel files from Reddit](https://www.reddit.com/r/trivia/comments/3wzpvt/free_database_of_50000_trivia_questions/)
 * [Some old IRC wiki](https://web.archive.org/web/20150418134735/http://www.irc-wiki.org/Category:Trivia_questions#Where_can_I_get_these_funky_new_questions.3F)
 * [MoxQuizz](http://moxquizz.de/download.html)
 
-## 3.2 How it should work
+## 4.2 How it should work
 
 - The trivia sources package will be responsible for managing trivia sources: loading questions from sources, pre-loading questions and providing the means to interface with various types of sources.
 - A persistent file will contain the definition of all available sources (AKA the trivia sources file); this file will not contain actual questions, but the necessary information to use those sources to acquire questions. Ideally, this would be an XML file.
@@ -29,7 +35,7 @@
 - Using a TriviaSourceManager, users would be able to load into memory a number of trivia questions. TriviaSourceManager will also let users select which sources from which to take trivia.
 - Trivia sources will either be from a local file (CSV) or through internet. It shall be made possible to predownload trivia from internet sources in advance and convert them into a local trivia source.
 
-## 3.3 Implementation class diagram stub
+## 4.3 Implementation class diagram stub
 
 _(Keep in mind that this is not set in stone)_
 
@@ -55,7 +61,7 @@ These classes are part of bluepizza.voicetrivia.questions.sources:
 
 * **TriviaSourceManager**: Manages available trivia sources and lets the user generate a list of trivia questions based on the selected sources.
 
-## 3.4 Trivia Format
+## 4.4 Trivia Format
 
 Locally stored questions shall be stored in the following CSV format:
 
