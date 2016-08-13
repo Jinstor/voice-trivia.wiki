@@ -27,6 +27,8 @@
 
 ## 2.3 Implementation class diagram stub
 
+_(Keep in mind that this is not set in stone)_
+
 ![asdasd](http://i.imgur.com/JrO0N9K.png)
 
 These two classes are not part of bluepizza.voicetrivia.questions.sources, but rather bluepizza.voicetrivia.questions. However, they are needed for this part of the project:
