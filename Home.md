@@ -14,6 +14,5 @@ Taking a quick look on Google, there’s a lot of resources for trivia questions
 
 The app would be a trivia app that would be fully voice-controlled during play, so that it would be possible to play it while driving. It shouldn’t rely on touch controls or visual cues, except for menu navigation before/after playing.
 
-### Some Key Features
+Also: until recently, I did not have a data plan with my phone. I turned off cellular data and relied on pre-loading everything I would need for a trip (hence why I discovered Maps.me). I read a lot of complaints that data plans are expensive; the app should be able to preload questions over Wi-Fi but also work on demand if data is available.
 
-Until recently, I did not have a data plan with my phone. I turned off cellular data and relied on pre-loading everything I would need for a trip (hence why I discovered Maps.me). I read a lot of complaints that data plans are expensive; the app should be able to preload questions over Wi-Fi but also work on demand if data is available.
