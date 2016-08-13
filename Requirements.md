@@ -1,5 +1,9 @@
 # Trivia Sources
 
+### How it should work
+
+- 
+
 ### Implementation class diagram stub
 
 ![asdasd](http://i.imgur.com/JrO0N9K.png)
