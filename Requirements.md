@@ -31,23 +31,23 @@
 
 These two classes are not part of bluepizza.voicetrivia.questions.sources, but rather bluepizza.voicetrivia.questions. However, they are needed for this part of the project:
 
-* TriviaQuestion: Contains the definition of a question, including the string of the question as well as its answers. It will provide methods to generate a shuffled list of answers.
+* **TriviaQuestion**: Contains the definition of a question, including the string of the question as well as its answers. It will provide methods to generate a shuffled list of answers.
 
-* AnswerSet: A shuffled list of answers, returned by TriviaQuestion.generateAnswerSet()
+* **AnswerSet**: A shuffled list of answers, returned by TriviaQuestion.generateAnswerSet()
 
-* TriviaSource: The base class for all sources of trivia questions. Provides an abstract interface for acquiring trivia questions.
+These classes are part of bluepizza.voicetrivia.questions.sources:
 
-* PreloadedTriviaSource: A trivia source consisting of predownloaded questions from an online source.
+* **TriviaSource**: The base class for all sources of trivia questions. Provides an abstract interface for acquiring trivia questions.
 
-* CSVTriviaSource: A trivia source consisting of a CSV file.
+* **PreloadedTriviaSource**: A trivia source consisting of predownloaded questions from an online source.
 
-* ExcelTriviaSource: A trivia source consisting of an Excel file. (though this class could be scrapped if we took Excel files and first converted them into CSV)
+* **CSVTriviaSource**: A trivia source consisting of a CSV file.
 
-* OpenTDBTriviaSource: OpenTDB provides a handy web method for generating some random questions, this would be for it.
+* **ExcelTriviaSource**: A trivia source consisting of an Excel file. (though this class could be scrapped if we took Excel files and first converted them into CSV)
 
-* TriviaSourceManager: Manages available trivia sources and lets the user generate a list of trivia questions based on the selected sources.
+* **OpenTDBTriviaSource**: OpenTDB provides a handy web method for generating some random questions, this would be for it.
 
-These
+* **TriviaSourceManager**: Manages available trivia sources and lets the user generate a list of trivia questions based on the selected sources.
 
 ## 2.4 Trivia Format
 
