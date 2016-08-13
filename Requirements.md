@@ -1,4 +1,6 @@
-# Trivia Sources
+## IDE
+
+[Android Studio](https://developer.android.com/studio/index.html) will be the IDE used, since it's available on my primary OS (Ubuntu) and the official IDE for Android development. If you can get the project to load on a different IDE without breaking anything, that's fine too.
 
 ### How it should work
 
