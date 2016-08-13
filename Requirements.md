@@ -21,16 +21,33 @@
 - The trivia sources package will be responsible for managing trivia sources: loading questions from sources, pre-loading questions and providing the means to interface with various types of sources.
 - A persistent file will contain the definition of all available sources (AKA the trivia sources file); this file will not contain actual questions, but the necessary information to use those sources to acquire questions. Ideally, this would be an XML file.
 - There will be a default trivia sources file embedded within the application that will be generated if the application notices that it doesn't exist.
-- Users of this package will be able to load, save and later modify the trivia sources file.
+- Users of this package will be able to load, save and later modify the trivia sources file. 
+- Using a TriviaSourceManager, users would be able to load into memory a number of trivia questions. TriviaSourceManager will also let users select which sources from which to take trivia.
 - Trivia sources will either be from a local file (CSV) or through internet. It shall be made possible to predownload trivia from internet sources in advance and convert them into a local trivia source.
 
 ## 2.3 Implementation class diagram stub
 
 ![asdasd](http://i.imgur.com/JrO0N9K.png)
 
-TriviaQuestion: Contains the definition of a question, including the string of the question as well as its answers. It will provide methods to generate a shuffled list of answers.
+These two classes are not part of bluepizza.voicetrivia.questions.sources, but rather bluepizza.voicetrivia.questions. However, they are needed for this part of the project:
 
-AnswerSet: A shuffled list of answers, returned by TriviaQuestion.generateAnswerSet()
+* TriviaQuestion: Contains the definition of a question, including the string of the question as well as its answers. It will provide methods to generate a shuffled list of answers.
+
+* AnswerSet: A shuffled list of answers, returned by TriviaQuestion.generateAnswerSet()
+
+* TriviaSource: The base class for all sources of trivia questions. Provides an abstract interface for acquiring trivia questions.
+
+* PreloadedTriviaSource: A trivia source consisting of predownloaded questions from an online source.
+
+* CSVTriviaSource: A trivia source consisting of a CSV file.
+
+* ExcelTriviaSource: A trivia source consisting of an Excel file. (though this class could be scrapped if we took Excel files and first converted them into CSV)
+
+* OpenTDBTriviaSource: OpenTDB provides a handy web method for generating some random questions, this would be for it.
+
+* TriviaSourceManager: Manages available trivia sources and lets the user generate a list of trivia questions based on the selected sources.
+
+These
 
 ## 2.4 Trivia Format
 
