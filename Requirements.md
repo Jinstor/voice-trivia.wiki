@@ -14,7 +14,10 @@
 
 ### How it should work
 
-- Multiple sources of trivia questions should be
+- The trivia sources package will be responsible for managing trivia sources: loading questions from sources, pre-loading questions and providing the means to interface with various types of sources.
+- A persistent file will contain the definition of all available sources (AKA the trivia sources file); this file will not contain actual questions, but the necessary information to use those sources to acquire questions. Ideally, this would be an XML file.
+- There will be a default trivia sources file embedded within the application that will be generated if the application notices that it doesn't exist.
+- Users of this package will be able to load, save and later modify the trivia sources file.
 
 ### Implementation class diagram stub
 
