@@ -6,7 +6,7 @@ This being said, I drive to these events. I am always looking at a minimum of 6 
 
 Naturally, I use a GPS navigator when I don’t know where I’m going. This navigator also happens to be my Android phone, and works so well in tandem with my bluetooth receiver that I dropped my original plan of upgrading my car’s crappy stereo system. (The app I use is Maps.me, which can predownload maps so you don’t even need data. GPS signal is always available on phones)
 
-Still, there isn’t much for the GPS to do when there is 200km remaining before the next turn. Music can only do so much and I don’t have the attention span for audiobooks. Maybe a voice-controlled app could keep me entertained, but none of those exist! Why not _make_ a voice-controlled trivia app?
+Still, there isn’t much for the GPS to do when there is 200km remaining before the next turn. Music can only do so much and I don’t have the attention span for audiobooks. Maybe a voice-controlled app could keep me entertained, but none of those exist! So: why not _make_ a voice-controlled trivia app?
 
 Taking a quick look on Google, there’s a lot of resources for trivia questions. Some of them are free, others are paid. Voice recognition and text-to-speech libraries appear to be built into the Android SDK. The tools to make it a reality seem there; it’s merely a question of putting it together.
 
