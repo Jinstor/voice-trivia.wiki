@@ -19,7 +19,6 @@
 - There will be a default trivia sources file embedded within the application that will be generated if the application notices that it doesn't exist.
 - Users of this package will be able to load, save and later modify the trivia sources file.
 - Trivia sources will either be from a local file (CSV) or through internet. It shall be made possible to predownload trivia from internet sources in advance and convert them into a local trivia source.
-- 
 
 ### Implementation class diagram stub
 
