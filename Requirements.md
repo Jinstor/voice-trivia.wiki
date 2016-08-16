@@ -35,7 +35,15 @@ This is the core of the application; the classes of the objects that are created
 - Using a TriviaSourceManager, users would be able to load into memory a number of trivia questions. TriviaSourceManager will also let users select which sources from which to take trivia.
 - Trivia sources will come mainly from local CSV files, which are stored in a predetermined folder (the name of which is TBD). It will be possible to predownload trivia coming from a web source.
 
-## 4.3 Implementation class diagram stub
+## 4.3 Trivia Format
+
+Locally stored questions shall be stored in the following CSV format:
+
+`"<question>",<category>,"<rightAnswer>"[,"<wrongAnswer0>","<wrongAnswer1>","<wrongAnswerN>"]`
+
+Wrong answers are optional - if no wrong answers are specified, no choices will be given when the question is asked. A hint could be provided, such as the first letter of the answer.
+
+## 4.4 Implementation class diagram stub
 
 _(Keep in mind that this is not set in stone)_
 
@@ -60,14 +68,6 @@ These classes are part of bluepizza.voicetrivia.questions.sources:
 * **OpenTDBTriviaSource**: OpenTDB provides a handy web method for generating some random questions, this would be for it.
 
 * **TriviaSourceManager**: Manages available trivia sources and lets the user generate a list of trivia questions based on the selected sources.
-
-## 4.4 Trivia Format
-
-Locally stored questions shall be stored in the following CSV format:
-
-`<question>,<category>,<rightAnswer>[,<wrongAnswer0>,<wrongAnswer1>,<wrongAnswerN>]`
-
-Wrong answers are optional - if no wrong answers are specified, no choices will be given when the question is asked. A hint could be provided, such as the first letter of the answer.
 
 # 5. Trivia Engine (package bluepizza.voicetrivia.triviaengine)
 
