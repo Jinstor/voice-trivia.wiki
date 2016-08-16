@@ -71,9 +71,13 @@ Wrong answers are optional - if no wrong answers are specified, no choices will 
 
 # 5. Trivia Engine (package bluepizza.voicetrivia.triviaengine)
 
-Here's a state chart of how I envision it, depending on whether a single player or multiplayer game is chosen. Will remake this in a proper flowchart.
+Here is how a single player game would flow:
 
-![chocolate](http://i.imgur.com/BOIcUOA.png)
+![pie](http://imgur.com/mfbnem9.png)
+
+...And how a sequential multiplayer game would flow:
+
+![chocolate](http://imgur.com/Q5YocGR.png)
 
 # 6. User Interface (package bluepizza.voicetrivia.ui)
 
