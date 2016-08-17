@@ -39,9 +39,10 @@ This is the core of the application; the classes of the objects that are created
 
 Locally stored questions shall be stored in the following CSV format:
 
-`"<question>",<category>,"<rightAnswer>"[,"<wrongAnswer0>","<wrongAnswer1>","<wrongAnswerN>"]`
+`"<question>",<category>,"<rightAnswer>","<wrongAnswer0>","<wrongAnswer1>","<wrongAnswerN>"`
 
-Wrong answers are optional - if no wrong answers are specified, no choices will be given when the question is asked. A hint could be provided, such as the first letter of the answer.
+* Commas should be allowed inside quotation marks and not be part of the CSV format as they may appear in questions.
+* Wrong answers are optional - if no wrong answers are specified, no choices will be given when the question is asked. A hint could be provided, such as the first letter of the answer.
 
 ## 4.4 Implementation class diagram stub
 
