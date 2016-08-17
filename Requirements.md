@@ -29,11 +29,11 @@ This is the core of the application; the classes of the objects that are created
 ## 4.2 How it should work
 
 - The trivia sources package will be responsible for managing trivia sources: loading questions from sources, pre-loading questions and providing the means to interface with various types of sources.
-- A persistent file will contain the definition of all available sources (AKA the trivia sources file); this file will not contain actual questions, but the necessary information to use those sources to acquire questions. Ideally, this would be an XML file.
-- There will be a default trivia sources file embedded within the application that will be generated if the application notices that it doesn't exist.
 - Users of this package will be able to load, save and later modify the trivia sources file. 
 - Using a TriviaSourceManager, users would be able to load into memory a number of trivia questions. TriviaSourceManager will also let users select which sources from which to take trivia.
 - Trivia sources will come mainly from local CSV files. It will be possible to predownload trivia coming from a web source. The files will be stored in the sources/ directory under the directory returned by [getExternalFilesDir()](https://developer.android.com/reference/android/content/Context.html#getExternalFilesDir(java.lang.String)).
+- There will be default trivia sources files embedded within the application that will be generated when the sources/ directory doesn't exist.
+- This package should provide an easily accessible static method or field that contains all available sources without loading them. Each source should be easily loaded on demand (hint: CSV trivia sources should be a class with a method for loading the questions by reading the file)
 
 ## 4.3 Trivia Format
 
