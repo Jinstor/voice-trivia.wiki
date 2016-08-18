@@ -9,13 +9,13 @@
 
 # 2. Top-Level Architecture
 
-![potato](http://i.imgur.com/DCkX3yj.png)
+![potato](http://imgur.com/4a2g3jx.png)
 
 # 3. Trivia Questions (package bluepizza.voicetrivia.questions)
 
 This is the core of the application; the classes of the objects that are created by the triviasources package and used by triviaengine package are in here: (there isn't much here, right now)
 
-![waffles](http://imgur.com/J5dmSHV.jpg)
+![waffles](http://imgur.com/wPtppBI)
 
 # 4. Trivia Sources (package bluepizza.voicetrivia.questions.sources)
 
@@ -48,7 +48,7 @@ Locally stored questions shall be stored in the following CSV format:
 
 _(Keep in mind that this is not set in stone)_
 
-![asdasd](http://i.imgur.com/JrO0N9K.png)
+![asdasd](http://imgur.com/EfzNRQS.png)
 
 These two classes are not part of bluepizza.voicetrivia.questions.sources, but rather bluepizza.voicetrivia.questions. However, they are needed for this part of the project:
 
@@ -74,12 +74,13 @@ These classes are part of bluepizza.voicetrivia.questions.sources:
 
 Here is how a single player game would flow:
 
-![pie](http://imgur.com/mfbnem9.png)
+![pie](http://imgur.com/YSPu38O.png)
 
 ...And how a sequential multiplayer game would flow:
 
-![chocolate](http://imgur.com/Q5YocGR.png)
+![chocolate](http://imgur.com/JTIlhqK.png)
 
 # 6. User Interface (package bluepizza.voicetrivia.ui)
 
-(Under construction)
+Not much to say for now, though here is a statechart diagram of how I am envisioning it:
+![bbqribs](http://imgur.com/hVak8ba.png)
