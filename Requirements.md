@@ -26,7 +26,7 @@ This is the core of the application; the classes of the objects that are created
 ## 5.1 Links to actual trivia sources
 
 * [OpenTDB](http://opentdb.com/api_config.php)
-* [This awesome guy's Excel files from Reddit](https://www.reddit.com/r/trivia/comments/3wzpvt/free_database_of_50000_trivia_questions/)
+* [/u/007craft's Excel files from Reddit](https://www.reddit.com/r/trivia/comments/3wzpvt/free_database_of_50000_trivia_questions/)
 * [Some old IRC wiki](https://web.archive.org/web/20150418134735/http://www.irc-wiki.org/Category:Trivia_questions#Where_can_I_get_these_funky_new_questions.3F)
 * [MoxQuizz](http://moxquizz.de/download.html)
 
@@ -64,11 +64,7 @@ These classes are part of bluepizza.voicetrivia.questions.sources:
 
 * **TriviaSource**: The base class for all sources of trivia questions. Provides an abstract interface for acquiring trivia questions.
 
-* **PreloadedTriviaSource**: A trivia source consisting of predownloaded questions from an online source.
-
 * **CSVTriviaSource**: A trivia source consisting of a CSV file.
-
-* **ExcelTriviaSource**: A trivia source consisting of an Excel file. (though this class could be scrapped if we took Excel files and first converted them into CSV)
 
 * **OpenTDBTriviaSource**: OpenTDB provides a handy web method for generating some random questions, this would be for it.
 
