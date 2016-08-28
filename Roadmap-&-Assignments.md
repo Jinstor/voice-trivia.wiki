@@ -8,7 +8,7 @@ A rough visualization of the tasks to be done:
 
 # Assignments
 
-## 1. CSV Reader
+## 1. CSV Reader (Part I)
 
 ### Summary
 
@@ -28,3 +28,23 @@ All I need is a class that inherits from BufferedReader with the following crite
 The three values would be **waffles**, **500** and **"The best waffles, like, ever"**.
 * Quotation marks are to be included when parsing if they are present.
 * If readLine() returns null when it's called, then readCSVLine() is to return null.
+
+## 2. Trivia Sources Manager
+
+### Summary
+
+This static class will provide means of managing local trivia sources, whether it's loading or saving them.
+
+### Usage
+
+1. 
+
+### Specifications
+
+* 
+
+# Assignments
+
+## 3. CSV Reader (Part II)
+
+### Summary
