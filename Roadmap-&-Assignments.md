@@ -14,3 +14,15 @@ A rough visualization of the tasks to be done:
 
 I need a class for easily reading lines in a CSV file, CSV standing for "**C**omma-**S**eparated **V**alues". This is essentially just a text file with multiple lines where columns are delimited by commas, regardless of their visual alignment. See example CSV file [here](http://www.ibm.com/support/knowledgecenter/en/SVU13_7.2.1/com.ibm.ismsaas.doc/reference/LocationsImportSample.csv?view=kc).
 
+### Specifications
+
+All I need is a class that inherits from BufferedReader with the following criteria:
+
+* It must be named CSVReader.
+* It must inherit from BufferedReader.
+* It must provide the same constructors as BufferedReader does.
+* There must be a public method called readCSVLine() that returns a String array. This method will essentially call the base class' readLine() method and return the comma-separated values from that line as an array. However, be mindful that commas within quotation marks are not delimiters; i.e. the following line consists of only THREE values:
+`waffles,500,"The best waffles, like, ever"`
+The three values would be **waffles**, **500** and **"The best waffles, like, ever"**.
+* Quotation marks are to be included when parsing if they are present.
+* If readLine() returns null when it's called, then readCSVLine() is to return null.
