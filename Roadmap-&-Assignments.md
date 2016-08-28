@@ -22,7 +22,8 @@ All I need is a class that inherits from BufferedReader with the following crite
 
 * It must be named CSVReader.
 * It must inherit from BufferedReader.
-* It must provide the same constructors as BufferedReader does.
+* It must provide two public constructors that are identical to BufferedReader's.
+* There should be a variable called textLength that is assigned to the textLength parameter in the constructor. This value consists of the total number of characters within the stream. It should be accessible from outside the class, but not modifiable.
 * There must be a public method called readCSVLine() that returns a String array. This method will essentially call the base class' readLine() method and return the comma-separated values from that line as an array. However, be mindful that commas within quotation marks are not delimiters; i.e. the following line consists of only THREE values:
 `waffles,500,"The best waffles, like, ever"`
 The three values would be **waffles**, **500** and **"The best waffles, like, ever"**.
@@ -37,14 +38,8 @@ This static class will provide means of managing local trivia sources, whether i
 
 ### Usage
 
-1. 
+1. TBD
 
 ### Specifications
 
-* 
-
-# Assignments
-
-## 3. CSV Reader (Part II)
-
-### Summary
+* TBD
