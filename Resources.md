@@ -1,7 +1,14 @@
 ## Applications Used
 
-IDE used is: [Android Studio](https://developer.android.com/studio/index.html) (Visual Studio is off-limits since my primary OS is Ubuntu)
-For UML Diagrams: [StarUML](http://staruml.io/)
+Some applications I am using throughout development:
+
+* [Android Studio](https://developer.android.com/studio/index.html)
+* [StarUML](http://staruml.io/)
+* [LibreOffice](https://www.libreoffice.org/) (Microsoft Office substitute)
+
+Some generally helpful apps:
+
+* [Notepad++](https://notepad-plus-plus.org/)
 
 ## Trivia Sources
 
