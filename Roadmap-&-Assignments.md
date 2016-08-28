@@ -14,6 +14,8 @@ A rough visualization of the tasks to be done:
 
 I need a class for easily reading lines in a CSV file, CSV standing for "**C**omma-**S**eparated **V**alues". This is simply a text file with multiple lines where columns are delimited by commas, regardless of their visual alignment. It's kind of like a ghetto Excel file. See example CSV file [here](http://www.ibm.com/support/knowledgecenter/en/SVU13_7.2.1/com.ibm.ismsaas.doc/reference/LocationsImportSample.csv?view=kc).
 
+This class will extend an existing class used for reading through a stream of data. In our context, the stream of data would be a plain text file in CSV format.
+
 ### Specifications
 
 All I need is a class that inherits from BufferedReader with the following criteria:
