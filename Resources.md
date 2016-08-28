@@ -1,10 +1,10 @@
 ## Applications Used
 
-Some applications I am using throughout development:
+Applications I am using throughout development:
 
-* [Android Studio](https://developer.android.com/studio/index.html)
-* [StarUML](http://staruml.io/)
-* [LibreOffice](https://www.libreoffice.org/) (Microsoft Office substitute)
+* [Android Studio](https://developer.android.com/studio/index.html) - IDE
+* [StarUML](http://staruml.io/) - For drawing UML diagrams
+* [LibreOffice](https://www.libreoffice.org/) - Microsoft Office substitute
 
 Some generally helpful apps:
 
