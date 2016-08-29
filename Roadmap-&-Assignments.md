@@ -36,10 +36,11 @@ The three values would be **waffles**, **500** and **"The best waffles, like, ev
 
 This static class will provide means of managing local trivia sources, whether it's loading or saving them.
 
-### Usage
-
-1. TBD
-
 ### Specifications
 
-* TBD
+* This will be a static class called SourceManager.
+
+### Usage
+
+1. There should be a variable containing the full path of 
+
