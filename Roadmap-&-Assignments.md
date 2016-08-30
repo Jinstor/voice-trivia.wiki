@@ -25,7 +25,7 @@ All I need is a class that inherits from BufferedReader with the following crite
 * It must provide two public constructors that are identical to BufferedReader's.
 * There must be a public method called readCSVLine() that returns a String array. This method will essentially call the base class' readLine() method and return the comma-separated values from that line as an array. However, be mindful that commas within quotation marks are not delimiters; i.e. the following line consists of only THREE values:
 `waffles,500,"The best waffles, like, ever"`
-The three values would be **waffles**, **500** and **"The best waffles, like, ever"**.
+The three values would be **waffles**, **500** and **"The best waffles, like, ever"**. Essentially, the method will call `this.readLine()`, which will return a String consisting of a single line from a CSV file that must be split and returned by the method.
 * Quotation marks are to be included when parsing if they are present.
 * If readLine() returns null when it's called, then readCSVLine() is to return null.
 
