@@ -27,6 +27,7 @@ All I need is a class that inherits from BufferedReader with the following crite
 `waffles,500,"The best waffles, like, ever"`
 The three values would be **waffles**, **500** and **"The best waffles, like, ever"**. Essentially, the method will call `this.readLine()`, which will return a String consisting of a single line from a CSV file that must be split and returned by the method.
 * Quotation marks are to be included when parsing if they are present.
+* \r and \n characters at the end of each line are to be ignored.
 * If readLine() returns null when it's called, then readCSVLine() is to return null.
 
 ## 2. Trivia Sources Manager
