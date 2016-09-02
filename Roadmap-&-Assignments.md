@@ -30,18 +30,18 @@ The three values would be **waffles**, **500** and **"The best waffles, like, ev
 * \r and \n characters at the end of each line are to be ignored.
 * If readLine() returns null when it's called, then readCSVLine() is to return null.
 
-## 2. Trivia Sources Manager
+## 2. MultiMap
 
 ### Summary
 
-This static class will provide means of managing local trivia sources, whether it's loading or saving them.
+**Heads-up: This requires an understanding on dictionary/map containers as well as generics (which are similar to C++ templates). **
+
+A multimap is a dictionary/map that ties multiple values to the same key. Instead of always always creating a HashMap<K, ArrayList<V>> and worrying about first instantiating the ArrayList values, having a class that takes care of this would be handy.
 
 ### Specifications
 
-* This will be a static class called SourceManager. All of its public members are static and this class cannot be inherited.
-* A variable should define the full path of the local trivia sources folder. It must be changeable from outside the class.
-
-### Usage
-
-1. There should be a variable containing the full path of 
-
+* The class declaration will take two generic type parameters: K and V.
+* The class will implement Map<K, ArrayList<V>>.
+* An internal HashMap<K, ArrayList<V>> is to be used to implement all methods from Map<K, ArrayList<V>>. Every Map method will be mapped to the internal HashMap.
+* A public default constructor must be provided. The internal HashMap<K, ArrayList<V>> is to be instantiated there.
+* The class will provide a method with the following signature: `public ArrayList<V> put(K key, V value)`, which will put a new value in the (to be continued)
